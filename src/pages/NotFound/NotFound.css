@@ -1,0 +1,9 @@
+.not-found {
+  text-align: center;
+  padding: 96px 0;
+}
+
+.not-found h1 {
+  font-size: clamp(3rem, 12vw, 5rem);
+  color: var(--accent);
+}
