@@ -1,3 +1,4 @@
+import { asset } from "../../../utils/asset";
 import { profile } from "../../../data/content";
 import SocialLinks from "../../../components/SocialLinks/SocialLinks";
 
@@ -10,7 +11,7 @@ export default function Hero() {
   return (
     <section id="inicio" className="hero">
       {profile.avatar ? (
-        <img className="avatar" src={profile.avatar} alt={profile.name} />
+        <img className="avatar" src={asset(profile.avatar)} alt={profile.name} />
       ) : (
         <div className="avatar avatar-fallback">{initials}</div>
       )}
@@ -24,7 +25,7 @@ export default function Hero() {
           Ver proyectos
         </a>
         {profile.cv && (
-          <a className="btn" href={profile.cv} target="_blank" rel="noreferrer">
+          <a className="btn" href={asset(profile.cv)} target="_blank" rel="noreferrer">
             Descargar CV
           </a>
         )}

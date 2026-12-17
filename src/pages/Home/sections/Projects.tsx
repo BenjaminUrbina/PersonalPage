@@ -1,3 +1,4 @@
+import { asset } from "../../../utils/asset";
 import { projects } from "../../../data/content";
 
 export default function Projects() {
@@ -12,7 +13,7 @@ export default function Projects() {
         {projects.map((p) => (
           <article key={p.title} className="card">
             {p.image ? (
-              <img className="card-img" src={p.image} alt={p.title} />
+              <img className="card-img" src={asset(p.image)} alt={p.title} />
             ) : (
               <div className="card-img card-img-fallback">{p.title[0]}</div>
             )}

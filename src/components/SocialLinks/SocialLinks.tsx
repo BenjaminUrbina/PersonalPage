@@ -1,3 +1,4 @@
+import { asset } from "../../utils/asset";
 import type { CSSProperties } from "react";
 import { socials } from "../../data/content";
 import "./SocialLinks.css";
@@ -13,7 +14,7 @@ export default function SocialLinks() {
             <span
               className="social-icon"
               aria-hidden
-              style={{ "--icon": `url("${s.icon}")` } as CSSProperties}
+              style={{ "--icon": `url("${asset(s.icon)}")` } as CSSProperties}
             />
           )}
           <span>{s.name}</span>

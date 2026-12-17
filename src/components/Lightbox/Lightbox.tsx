@@ -1,3 +1,4 @@
+import { asset } from "../../utils/asset";
 import { useEffect } from "react";
 import "./Lightbox.css";
 
@@ -13,7 +14,7 @@ export default function Lightbox({ photo, onClose }: { photo: Photo; onClose: ()
   return (
     <div className="lightbox" onClick={onClose} role="dialog" aria-modal="true">
       <figure onClick={(e) => e.stopPropagation()}>
-        <img src={photo.src} alt={photo.caption} />
+        <img src={asset(photo.src)} alt={photo.caption} />
         <figcaption>{photo.caption}</figcaption>
       </figure>
       <button className="lightbox-close" onClick={onClose} aria-label="Cerrar">

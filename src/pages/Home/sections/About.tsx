@@ -1,3 +1,4 @@
+import { asset } from "../../../utils/asset";
 import type { CSSProperties } from "react";
 import { profile, links, technologies } from "../../../data/content";
 
@@ -31,7 +32,7 @@ export default function About() {
                   className="tech-icon"
                   role="img"
                   aria-label={t.alt}
-                  style={{ "--icon": `url("${t.icon}")` } as CSSProperties}
+                  style={{ "--icon": `url("${asset(t.icon)}")` } as CSSProperties}
                 />
                 <span>{t.name}</span>
               </li>
