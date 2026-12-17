@@ -1,3 +1,4 @@
+import { asset } from "../../../utils/asset";
 import { experience } from "../../../data/content";
 import type { Photo } from "../../../components/Lightbox/Lightbox";
 
@@ -29,7 +30,7 @@ export default function ExperienceSection({
                     onClick={() => onOpenPhoto(ph)}
                     aria-label={ph.caption}
                   >
-                    <img src={ph.src} alt={ph.caption} loading="lazy" />
+                    <img src={asset(ph.src)} alt={ph.caption} loading="lazy" />
                   </button>
                 ))}
               </div>

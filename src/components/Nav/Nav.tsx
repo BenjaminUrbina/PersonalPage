@@ -12,7 +12,7 @@ export default function Nav() {
     <header className="nav">
       <nav>
         {items.map(([id, label]) => (
-          <a key={id} href={`/#${id}`}>
+          <a key={id} href={`${import.meta.env.BASE_URL}#${id}`}>
             {label}
           </a>
         ))}
